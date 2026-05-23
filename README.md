@@ -1,4 +1,4 @@
-# Node.js Server Example
+# Node.js Server Examples
 
 A simple Node.js HTTP server that returns JSON responses.
 
